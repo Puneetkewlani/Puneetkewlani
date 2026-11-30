@@ -1,21 +1,19 @@
-<!-- ⚠️ Replace every YOUR_USERNAME with your GitHub username -->
- 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=Puneet%20Kewlani&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Full%20Stack%20Learner%20%7C%20Ethical%20Hacking%20Enthusiast%20%7C%20Student-Centric%20Builder&descAlignY=65&descSize=18" width="100%"/>
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=%F0%9F%8E%93+College+Student+%7C+Full+Stack+Learner;%F0%9F%94%90+Ethical+Hacking+Enthusiast;%F0%9F%A4%96+Building+AI-driven+Student+Solutions;%F0%9F%A7%A0+Mental+Health+Support+Systems;%F0%9F%9A%80+Let's+build+something+meaningful" alt="Typing SVG" />
 </a>
 <br/>
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=7b2ff7&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=302b63)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&logo=github&color=24243e)
+![Profile Views](https://komarev.com/ghpvc/?username=Puneetkewlani&label=Profile%20Views&color=7b2ff7&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Puneetkewlani?style=for-the-badge&logo=github&color=302b63)
+![Stars](https://img.shields.io/github/stars/Puneetkewlani?style=for-the-badge&logo=github&color=24243e)
  
 </div>
 ---
  
 ## 🌟 About Me
  
-<img align="right" width="320" src="https://raw.githubusercontent.com/Rakshit-Kumar/Assets/main/coding.gif" alt="coding" onerror="this.style.display='none'"/>
+<img align="right" width="340" src="./assets/hero.svg" alt="coding illustration"/>
 I am a passionate developer focused on building platforms that solve **real-world student problems**.
 My interests lie in:
  
@@ -46,6 +44,7 @@ My interests lie in:
 ### 📚 CaMpusNoTEs
 **Major Ongoing Project**
  
+<img src="./assets/campusnotes.svg" width="100%" alt="CaMpusNoTEs"/>
 A student-centric academic platform to centralize college resources.
  
 **🎯 Vision:** A complete academic ecosystem for college students.
@@ -67,6 +66,7 @@ A student-centric academic platform to centralize college resources.
 ### 🏋️ Fitness Blog Website
 **Personal Project**
  
+<img src="./assets/fitness.svg" width="100%" alt="Fitness Blog"/>
 A fitness platform helping beginners and students understand:
  
 - 🥗 Diet Plans
@@ -87,6 +87,9 @@ Goal: simple, practical and structured fitness knowledge for everyday users.
 ## 🔐 Cybersecurity & Ethical Hacking Journey
  
 <div align="center">
+  <img src="./assets/security.svg" width="460" alt="Cybersecurity"/>
+</div>
+<div align="center">
 ![Ethical Hacking](https://img.shields.io/badge/Tutedude-Ethical%20Hacking%20Course-success?style=for-the-badge&logo=hackthebox&logoColor=white)
 ![PortSwigger](https://img.shields.io/badge/PortSwigger-SQLi%20%26%20XSS%20Labs-orange?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-RootMe%20Completed-red?style=for-the-badge&logo=tryhackme&logoColor=white)
@@ -104,6 +107,9 @@ Goal: simple, practical and structured fitness knowledge for everyday users.
  
 ### 🧠 Student Mental Health Bot — Smart India Hackathon (SIH)
  
+<div align="center">
+  <img src="./assets/mentalhealth.svg" width="460" alt="Mental Health Bot"/>
+</div>
 Worked in a team to build a mental health chatbot designed for students.
  
 | 🎯 Key Focus | 💪 Skills Strengthened |
@@ -118,17 +124,12 @@ Worked in a team to build a mental health chatbot designed for students.
 ## 📊 GitHub Stats
  
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff&icon_color=7b2ff7" />
-<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f0c29" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Puneetkewlani&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff&icon_color=7b2ff7" />
+<img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=Puneetkewlani&theme=tokyonight&hide_border=true&background=0f0c29" />
 <br/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Puneetkewlani&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00f7ff" />
 </div>
 ### 🧊 3D Contribution Graph
- 
-<!--
-  To enable: add the "profile-3d-contrib" GitHub Action to your profile repo
-  (https://github.com/yoshi389111/github-profile-3d-contrib). It generates the SVG below.
--->
  
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D Contribution Graph" />
@@ -136,7 +137,7 @@ Worked in a team to build a mental health chatbot designed for students.
 ### 🐍 Contribution Snake
  
 <div align="center">
-  <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="snake" />
+  <img src="https://raw.githubusercontent.com/Puneetkewlani/Puneetkewlani/output/github-contribution-grid-snake-dark.svg" alt="snake" />
 </div>
 ---
  
@@ -168,11 +169,8 @@ Always open to:
 - 🏁 Hackathons
 - 🎓 Student Tech Projects
 - 💡 Startup Ideas
- 
 <div align="center">
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Puneetkewlani)
  
 ### Let's build something meaningful 🚀
  
